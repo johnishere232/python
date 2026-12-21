@@ -1,0 +1,5 @@
+print("hi im lebrownie")
+print("i love soccer")
+print("i also really love brownies")
+print("the result of 5 + 72 is", 5 + 72)
+print("also 77 + 345 is", 77 + 345)
